@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Disk Lens
+Comment=See what fills your disk, and where it sits
+Exec=disklens %f
+Icon=disklens
+Terminal=false
+Categories=System;Filesystem;
+Keywords=disk;storage;space;usage;full;treemap;duplicates;
+StartupWMClass=disklens

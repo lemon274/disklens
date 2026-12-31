@@ -1,0 +1,4 @@
+/build/
+/testarea/files/
+__pycache__/
+/testarea/tmp-*/

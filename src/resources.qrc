@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="qmldir">qmldir</file>
+        <file alias="ActionButton.qml">ActionButton.qml</file>
+        <file alias="Chip.qml">Chip.qml</file>
+        <file alias="CommandLine.qml">CommandLine.qml</file>
+        <file alias="DetailsPane.qml">DetailsPane.qml</file>
+        <file alias="DuplicatesPage.qml">DuplicatesPage.qml</file>
+        <file alias="EmptyNote.qml">EmptyNote.qml</file>
+        <file alias="FilesPage.qml">FilesPage.qml</file>
+        <file alias="Glyph.qml">Glyph.qml</file>
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="MapPage.qml">MapPage.qml</file>
+        <file alias="Meter.qml">Meter.qml</file>
+        <file alias="NodeRow.qml">NodeRow.qml</file>
+        <file alias="Panel.qml">Panel.qml</file>
+        <file alias="SafetyTag.qml">SafetyTag.qml</file>
+        <file alias="ScanPage.qml">ScanPage.qml</file>
+        <file alias="StartPage.qml">StartPage.qml</file>
+        <file alias="Ui.qml">Ui.qml</file>
+        <file alias="WhyPage.qml">WhyPage.qml</file>
+        <file alias="disklens.svg">../share/disklens.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>
